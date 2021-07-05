@@ -23,3 +23,5 @@ tensorflow-example
 
 ## 시계열 예측
 * https://github.com/lmoroney/dlaicourse/blob/master/TensorFlow%20In%20Practice/Course%204%20-%20S%2BP/S%2BP%20Week%204%20Lesson%203.ipynb
+## nlp
+* https://github.com/tesschung/TIL-garden/blob/master/Coursera/natural-language-processing-tensorflow/003_SequenceModels.md
