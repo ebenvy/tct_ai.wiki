@@ -20,3 +20,6 @@ tensorflow-example
 * Dropout은 저번에도 말씀드렸지만, 학습 도중 일부의 노드를 꺼버리는 것입니다. 물론 테스트 시에는 다시 켜집니다. 
 * Dropconnect는 노드를 0로 만드는 것이 아니라 웨이트를 0로 만드는 것입니다.
 * Batch Normalization은 굉장히 중요하면, 왠만하면 그냥 믿고 쓰셔도됩니다. 한 배치의 데이터를 열별로 정규화하는 것입니다. 이를 적용할 시, Learning rate를 조금 더 키워도 되고, dropout을 제거해도 되고, weight decay를 감소시켜도 됩니다. 등등 결국 Batch Normalization을 사용하면 많은 것이 개선됩니다.
+
+## 시계열 예측
+* https://github.com/lmoroney/dlaicourse/blob/master/TensorFlow%20In%20Practice/Course%204%20-%20S%2BP/S%2BP%20Week%204%20Lesson%203.ipynb
